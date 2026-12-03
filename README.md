@@ -76,5 +76,5 @@ Les PDF de référence de l'INS ne sont pas inclus dans ce dépôt. Indexez-les 
 
 ## Auteur
 
-**FONKOUA GANKE Voltaire**, ISE (Data Science, Marketing, NLP), ISSEA Yaoundé.
+**FONKOUA GANKE Voltaire**, Ingénieur Statisticien Economiste (Data Science, Marketing), ISSEA Yaoundé.
 Encadrement professionnel : M. KANA KENFACK Christophe, INS Cameroun.
