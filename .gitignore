@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets (mot de passe PostgreSQL, hôte Ollama, jeton ngrok)
+.env
+.streamlit/secrets.toml
+
+# Données de l'INS : on garde l'arborescence (README.txt) et le logo,
+# pas les documents
+data/**
+!data/**/
+!data/**/README.txt
+!data/logos/logo_INS.png
+
+# Documents et fichiers générés ailleurs dans le projet
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.log

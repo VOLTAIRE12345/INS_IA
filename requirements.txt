@@ -1,0 +1,13 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+pymupdf>=1.23.0
+python-docx>=0.8.11
+reportlab>=4.0.0
+requests>=2.31.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+python-calamine
+psycopg2-binary>=2.9.0
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
